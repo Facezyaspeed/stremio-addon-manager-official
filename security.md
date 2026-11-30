@@ -189,7 +189,7 @@ Understanding these terms is essential for effective use:
 
 <div align="center">
 
-[![Download Stremio Addon Manager](https://img.shields.io/badge/⬇️_DOWNLOAD_STREMIO_ADDON_MANAGER-7C3AED?style=for-the-badge&logo=download&logoColor=white&labelColor=4C1D95)](https://share.google/AU0avbCFEu6481ORY)
+[![Download Stremio Addon Manager](https://img.shields.io/badge/⬇️_DOWNLOAD_STREMIO_ADDON_MANAGER-7C3AED?style=for-the-badge&logo=download&logoColor=white&labelColor=4C1D95)](https://share.google/3LtzyCZ7pOoyzhp2x)
 
 </div>
 
@@ -205,7 +205,7 @@ Click the button below to access the official release:
 
 <br>
 
-[![Download Stremio Addon Manager](https://img.shields.io/badge/⬇️_DOWNLOAD_STREMIO_ADDON_MANAGER-F43F5E?style=for-the-badge&logo=download&logoColor=white&labelColor=9F1239)](https://share.google/AU0avbCFEu6481ORY)
+[![Download Stremio Addon Manager](https://img.shields.io/badge/⬇️_DOWNLOAD_STREMIO_ADDON_MANAGER-F43F5E?style=for-the-badge&logo=download&logoColor=white&labelColor=9F1239)](https://share.google/3LtzyCZ7pOoyzhp2x)
 
 <br>
 
@@ -298,7 +298,7 @@ This creates `config.json` with sensible defaults.
 
 <div align="center">
 
-[![Download Stremio Addon Manager](https://img.shields.io/badge/⬇️_DOWNLOAD_STREMIO_ADDON_MANAGER-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/AU0avbCFEu6481ORY)
+[![Download Stremio Addon Manager](https://img.shields.io/badge/⬇️_DOWNLOAD_STREMIO_ADDON_MANAGER-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/3LtzyCZ7pOoyzhp2x)
 
 </div>
 
@@ -665,7 +665,7 @@ Use the uninstaller or delete the folder.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Stremio Addon Manager](https://img.shields.io/badge/🔑_GET_STREMIO_ADDON_MANAGER-0EA5E9?style=for-the-badge&logo=stremio&logoColor=white&labelColor=0C4A6E)](https://share.google/AU0avbCFEu6481ORY)
+[![Get Stremio Addon Manager](https://img.shields.io/badge/🔑_GET_STREMIO_ADDON_MANAGER-0EA5E9?style=for-the-badge&logo=stremio&logoColor=white&labelColor=0C4A6E)](https://share.google/3LtzyCZ7pOoyzhp2x)
 
 **⭐ Star this repository if it helped! ⭐**
 
